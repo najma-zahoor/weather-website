@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Weather - موسم</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-cloud-sun-rain"></i>
+                <h1>Pakistan Weather <span>موسم</span></h1>
+            </div>
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search city...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="unit-toggle">
+                    <button class="unit-btn active" id="celsius-btn">°C</button>
+                    <button class="unit-btn" id="fahrenheit-btn">°F</button>
+                </div>
+            </div>
+        </header>
+
+        <div class="error-message" id="error-message">
+            Unable to fetch weather data. Please try again.
+        </div>
+
+        <div class="main-content">
+            <div class="current-weather">
+                <div class="loading" id="current-loading">
+                    <i class="fas fa-spinner fa-spin"></i> Loading weather data...
+                </div>
+                <div id="current-weather-content">
+                    <h2 class="location" id="location">Islamabad, Pakistan</h2>
+                    <p class="date" id="date">Monday, June 12, 2023</p>
+                    <div class="weather-icon">
+                        <i class="fas fa-sun" id="weather-icon"></i>
+                    </div>
+                    <h1 class="temperature" id="temperature">28°C</h1>
+                    <p class="description" id="description">Sunny</p>
+                    
+                    <div class="weather-details">
+                        <div class="detail">
+                            <i class="fas fa-wind"></i>
+                            <div class="detail-info">
+                                <p>Wind</p>
+                                <p id="wind">10 km/h</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-tint"></i>
+                            <div class="detail-info">
+                                <p>Humidity</p>
+                                <p id="humidity">45%</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-temperature-high"></i>
+                            <div class="detail-info">
+                                <p>Feels Like</p>
+                                <p id="feels-like">30°C</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-compress-alt"></i>
+                            <div class="detail-info">
+                                <p>Pressure</p>
+                                <p id="pressure">1015 hPa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-container" id="forecast-container">
+                    <!-- Forecast items will be inserted here by JavaScript -->
+                </div>
+            </div>
+
+            <div class="cities-section">
+                <h3>Major Cities of Pakistan</h3>
+                <div class="cities-container">
+                    <div class="city-card" data-city="Karachi">
+                        <h4>Karachi</h4>
+                        <p>32°C</p>
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="city-card" data-city="Lahore">
+                        <h4>Lahore</h4>
+                        <p>30°C</p>
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="city-card" data-city="Islamabad">
+                        <h4>Islamabad</h4>
+                        <p>28°C</p>
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="city-card" data-city="Peshawar">
+                        <h4>Peshawar</h4>
+                        <p>31°C</p>
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="city-card" data-city="Quetta">
+                        <h4>Quetta</h4>
+                        <p>25°C</p>
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <div class="city-card" data-city="Faisalabad">
+                        <h4>Faisalabad</h4>
+                        <p>29°C</p>
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 Pakistan Weather - موسم</p>
+            <p>Weather data for Pakistani cities</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
